@@ -23,12 +23,6 @@ const preview: Preview = {
   ],
   parameters: {
     layout: 'fullscreen',
-
-    options: {
-      storySort: {
-        order: ['Welcome', 'Examples'],
-      },
-    },
   },
 };
 

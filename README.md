@@ -9,7 +9,6 @@
 
 [![npm](https://img.shields.io/npm/v/@cp949/react-beautiful-dnd.svg)](https://www.npmjs.com/package/@cp949/react-beautiful-dnd)
 [![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-blue.svg)](https://conventionalcommits.org)
-[![Commitizen friendly](https://img.shields.io/badge/commitizen-friendly-blue.svg)](http://commitizen.github.io/cz-cli/)
 
 ![quote application example](https://user-images.githubusercontent.com/2182637/53614150-efbed780-3c2c-11e9-9204-a5d2e746faca.gif)
 

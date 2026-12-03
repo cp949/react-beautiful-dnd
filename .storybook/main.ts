@@ -21,6 +21,7 @@ const storybookConfig: StorybookConfig = {
   },
 
   stories: ['../stories/**/*.mdx', '../stories/**/*.stories.@(js|jsx|ts|tsx)'],
+  storySorts: [{ order: ['Welcome', 'Examples'] }],
 
   webpackFinal: async (config) => {
     // We need to disable the hot module reloading when we run the lighthouse audit,
